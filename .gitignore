@@ -1,0 +1,25 @@
+# WordPress Core
+wp-admin/
+wp-includes/
+index.php
+license.txt
+readme.html
+wp-*.php
+!wp-content/
+
+# Trừ thư mục content nhưng bỏ qua plugins/themes mặc định
+wp-content/themes/twentytwentytwo/
+wp-content/themes/twentytwentythree/
+wp-content/plugins/akismet/
+wp-content/plugins/hello.php
+
+# Bỏ qua các file cấu hình và upload
+wp-config.php
+wp-content/uploads/
+wp-content/blogs.dir/
+wp-content/upgrade/
+wp-content/backup-db/
+
+# OS files
+.DS_Store
+Thumbs.db
